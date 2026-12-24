@@ -6,6 +6,8 @@
     <title>Dmytro Koliasa | Senior Frontend Developer</title>
     <meta name="description" content="Dmytro Koliasa — Senior Frontend Developer. React, Next.js, TypeScript. 10+ years of commercial web development.">
     <meta name="theme-color" content="#0b0d12">
+    <meta name="color-scheme" content="dark">
+    <script>document.documentElement.classList.add("js")</script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,11 +15,12 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+    <a class="skip-link" href="#top">Skip to main content</a>
     <header class="header">
         <div class="container header__inner">
             <a href="#top" class="header__brand">Dmytro Koliasa <span>Senior Frontend Developer</span></a>
-            <button class="header__burger" type="button" aria-label="Menu" aria-expanded="false">&#9776;</button>
-            <nav class="header__nav">
+            <button class="header__burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-nav">&#9776;</button>
+            <nav class="header__nav" id="site-nav">
                 <a href="#about" class="header__link">About</a>
                 <a href="#experience" class="header__link">Experience</a>
                 <a href="#recent" class="header__link">Projects</a>
@@ -33,8 +36,8 @@
                 <h1 class="hero__title">Senior <em>Frontend</em> Developer</h1>
                 <p class="hero__lead">React, Next.js and TypeScript. 10+ years of commercial web development, 7+ of them with React. I build maintainable, reliable and fast user interfaces.</p>
                 <div class="hero__actions">
-                    <a href="#recent" class="btn btn--primary">View work</a>
-                    <a href="#contacts" class="btn btn--ghost">Get in touch</a>
+                    <a href="#recent" class="btn btn--primary">View Work</a>
+                    <a href="#contacts" class="btn btn--ghost">Get in Touch</a>
                 </div>
             </div>
         </section>
@@ -43,13 +46,13 @@
             <div class="container">
                 <div class="section__head reveal">
                     <div class="section__eyebrow">About</div>
-                    <h2 class="section__title">Professional summary</h2>
+                    <h2 class="section__title">Professional Summary</h2>
                 </div>
                 <p class="summary reveal">Frontend developer with 10+ years of commercial web development experience, including 7+ years with React. I specialize in React, Next.js and TypeScript, with a focus on maintainable architecture, reliable user interfaces and performance. I work with both established applications and new features, and use AI coding agents to speed up development while keeping engineering decisions and code quality under my control.</p>
 
                 <div class="section__head reveal" style="margin-top:72px">
                     <div class="section__eyebrow">Skills</div>
-                    <h2 class="section__title">Technical skills</h2>
+                    <h2 class="section__title">Technical Skills</h2>
                 </div>
                 <div class="skillgroups">
                     <div class="skillgroup reveal"><h3>Core</h3><ul class="chips"><li>React</li><li>Next.js</li><li>App Router</li><li>React Server Components</li><li>Server Actions</li><li>SSR</li><li>SSG</li><li>ISR</li><li>CSR</li><li>TypeScript</li><li>JavaScript (ES6+)</li><li>HTML5</li><li>CSS3</li></ul></div>
@@ -67,7 +70,7 @@
             <div class="container">
                 <div class="section__head reveal">
                     <div class="section__eyebrow">Experience</div>
-                    <h2 class="section__title">Where I've worked</h2>
+                    <h2 class="section__title">Where I’ve Worked</h2>
                 </div>
                 <ol class="timeline">
                     <li class="job reveal"><div class="job__date">Nov 2023 – Present</div><div><h3 class="job__title">onPoint Studio <span>Frontend Developer</span></h3><ul class="job__list"><li>Develop and maintain React and Next.js applications using TypeScript and GraphQL.</li><li>Build reusable UI components and hooks; implement rendering and routing strategies with SSR, SSG, ISR and CSR.</li><li>Integrate GraphQL APIs and WordPress as a headless CMS; build responsive interfaces with Tailwind CSS, shadcn/ui and SCSS.</li><li>Investigate and resolve frontend issues with a focus on maintainability and reliable application behavior.</li></ul></div></li>
@@ -85,18 +88,18 @@
             <div class="container">
                 <div class="section__head reveal">
                     <div class="section__eyebrow">Recent</div>
-                    <h2 class="section__title">Commercial work</h2>
+                    <h2 class="section__title">Commercial Work</h2>
                 </div>
                 <div class="works">
-                    <article class="work work--text reveal"><span class="work__badge">Frontend</span><p class="work__desc">Online ticket booking website (only Frontend)</p><a class="work__link" href="https://inbus.ua/" target="_blank" rel="nofollow noopener noreferrer">inbus.ua</a></article>
-                    <article class="work work--text reveal"><span class="work__badge">Frontend</span><p class="work__desc">Big online-store (only Frontend)</p><a class="work__link" href="https://estetic-shop.com.ua/" target="_blank" rel="nofollow noopener noreferrer">estetic-shop.com.ua</a></article>
-                    <article class="work work--text reveal"><span class="work__badge">Frontend</span><p class="work__desc">Big online-store (only Frontend)</p><a class="work__link" href="http://hoztovar.com.ua/" target="_blank" rel="nofollow noopener noreferrer">hoztovar.com.ua</a></article>
-                    <article class="work work--text reveal"><span class="work__badge">WordPress</span><p class="work__desc">Website with WordPress</p><a class="work__link" href="http://www.mt-alliance.com/" target="_blank" rel="nofollow noopener noreferrer">mt-alliance.com</a></article>
-                    <article class="work work--text reveal"><span class="work__badge">Frontend</span><p class="work__desc">Redesign of website for pharmacology company (only Frontend)</p><a class="work__link" href="https://collickid.ua/" target="_blank" rel="nofollow noopener noreferrer">collickid.ua</a></article>
-                    <article class="work work--text reveal"><span class="work__badge">Website</span><p class="work__desc">Paylite Merchant website</p><a class="work__link" href="https://paylitemerchant.com/" target="_blank" rel="nofollow noopener noreferrer">paylitemerchant.com</a></article>
-                    <article class="work work--text reveal"><span class="work__badge">Website</span><p class="work__desc">PVV website</p><a class="work__link" href="https://pvv.dk/" target="_blank" rel="nofollow noopener noreferrer">pvv.dk</a></article>
-                    <article class="work work--text reveal"><span class="work__badge">Website</span><p class="work__desc">Iguana Media Lab website</p><a class="work__link" href="https://www.iguanamedialab.dk/" target="_blank" rel="nofollow noopener noreferrer">iguanamedialab.dk</a></article>
-                    <article class="work work--text reveal"><span class="work__badge">Website</span><p class="work__desc">Haski website</p><a class="work__link" href="https://haski.ua/" target="_blank" rel="nofollow noopener noreferrer">haski.ua</a></article>
+                    <article class="work work--text reveal"><span class="work__badge">Frontend</span><p class="work__desc">Online ticket booking website (only Frontend)</p><a class="work__link" href="https://inbus.ua/" target="_blank" rel="nofollow noopener noreferrer">inbus.ua<span class="sr-only"> (opens in a new tab)</span></a></article>
+                    <article class="work work--text reveal"><span class="work__badge">Frontend</span><p class="work__desc">Big online-store (only Frontend)</p><a class="work__link" href="https://estetic-shop.com.ua/" target="_blank" rel="nofollow noopener noreferrer">estetic-shop.com.ua<span class="sr-only"> (opens in a new tab)</span></a></article>
+                    <article class="work work--text reveal"><span class="work__badge">Frontend</span><p class="work__desc">Big online-store (only Frontend)</p><a class="work__link" href="http://hoztovar.com.ua/" target="_blank" rel="nofollow noopener noreferrer">hoztovar.com.ua<span class="sr-only"> (opens in a new tab)</span></a></article>
+                    <article class="work work--text reveal"><span class="work__badge">WordPress</span><p class="work__desc">Website with WordPress</p><a class="work__link" href="http://www.mt-alliance.com/" target="_blank" rel="nofollow noopener noreferrer">mt-alliance.com<span class="sr-only"> (opens in a new tab)</span></a></article>
+                    <article class="work work--text reveal"><span class="work__badge">Frontend</span><p class="work__desc">Redesign of website for pharmacology company (only Frontend)</p><a class="work__link" href="https://collickid.ua/" target="_blank" rel="nofollow noopener noreferrer">collickid.ua<span class="sr-only"> (opens in a new tab)</span></a></article>
+                    <article class="work work--text reveal"><span class="work__badge">Website</span><p class="work__desc">Paylite Merchant website</p><a class="work__link" href="https://paylitemerchant.com/" target="_blank" rel="nofollow noopener noreferrer">paylitemerchant.com<span class="sr-only"> (opens in a new tab)</span></a></article>
+                    <article class="work work--text reveal"><span class="work__badge">Website</span><p class="work__desc">PVV website</p><a class="work__link" href="https://pvv.dk/" target="_blank" rel="nofollow noopener noreferrer">pvv.dk<span class="sr-only"> (opens in a new tab)</span></a></article>
+                    <article class="work work--text reveal"><span class="work__badge">Website</span><p class="work__desc">Iguana Media Lab website</p><a class="work__link" href="https://www.iguanamedialab.dk/" target="_blank" rel="nofollow noopener noreferrer">iguanamedialab.dk<span class="sr-only"> (opens in a new tab)</span></a></article>
+                    <article class="work work--text reveal"><span class="work__badge">Website</span><p class="work__desc">Haski website</p><a class="work__link" href="https://haski.ua/" target="_blank" rel="nofollow noopener noreferrer">haski.ua<span class="sr-only"> (opens in a new tab)</span></a></article>
                 </div>
             </div>
         </section>
@@ -106,13 +109,13 @@
         <div class="container">
             <div class="footer__inner">
                 <div>
-                    <h2 class="footer__title">Let's work together</h2>
+                    <h2 class="footer__title">Let’s Work Together</h2>
                     <p class="footer__sub">Dmytro Koliasa · Senior Frontend Developer · Zhytomyr, Ukraine</p>
                 </div>
                 <ul class="contacts">
                     <li class="contacts__item"><span class="contacts__label">E-mail</span><a class="contacts__value" href="mailto:kolyasademetrio@gmail.com">kolyasademetrio@gmail.com</a></li>
                     <li class="contacts__item"><span class="contacts__label">Phone</span><a class="contacts__value" href="tel:+380689571824">+38 (068) 957-18-24</a></li>
-                    <li class="contacts__item"><span class="contacts__label">Telegram</span><a class="contacts__value" href="https://t.me/+380689571824" target="_blank" rel="noopener noreferrer">+38 (068) 957-18-24</a></li>
+                    <li class="contacts__item"><span class="contacts__label">Telegram</span><a class="contacts__value" href="https://t.me/+380689571824" target="_blank" rel="noopener noreferrer">+38 (068) 957-18-24<span class="sr-only"> (opens in a new tab)</span></a></li>
                 </ul>
             </div>
             <p class="footer__copy">© Dmytro Koliasa</p>

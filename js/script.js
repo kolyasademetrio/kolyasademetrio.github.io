@@ -16,11 +16,16 @@
 		var open = nav.classList.toggle('is-open');
 		burger.setAttribute('aria-expanded', open);
 	});
-	links.forEach(function (a) {
-		a.addEventListener('click', function () {
-			nav.classList.remove('is-open');
-			burger.setAttribute('aria-expanded', 'false');
-		});
+	function closeMenu() {
+		nav.classList.remove('is-open');
+		burger.setAttribute('aria-expanded', 'false');
+	}
+	links.forEach(function (a) { a.addEventListener('click', closeMenu); });
+	document.addEventListener('keydown', function (e) {
+		if (e.key === 'Escape' && nav.classList.contains('is-open')) {
+			closeMenu();
+			burger.focus();
+		}
 	});
 
 	// reveal on scroll + active nav link
