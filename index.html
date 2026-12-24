@@ -2,460 +2,123 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <!-- The above 3 meta tags *must* come first in the head; any other head content must come *after* these tags -->
-    <title>Коляса Дмитрий | ВЕБ - вёрстка</title>
+    <title>Dmytro Koliasa | Senior Frontend Developer</title>
+    <meta name="description" content="Dmytro Koliasa — Senior Frontend Developer. React, Next.js, TypeScript. 10+ years of commercial web development.">
+    <meta name="theme-color" content="#0b0d12">
 
-    <!-- Bootstrap -->
-    <link href="css/bootstrap.css" rel="stylesheet">
-
-    <!-- fonts css -->
-    <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,700,900" rel="stylesheet">
-
-    <!-- custom css -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
-
-
-    <!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
-    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
-    <!--[if lt IE 9]>
-      <script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
-      <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
-    <![endif]-->
 </head>
 <body>
-    <!-- header -->
-    <header class="header" id="header">
-        <div class="container">
-            <div class="row">
-                <div class="col-xs-12 header__itemInner">
-                    <div class="header__data">
-                        <div class="header__myName">Коляса Дмитрий</div>
-                        <div class="header__myProf">ВЕБ-верстка.</div>
-                    </div>
-
-                    <div class="header__phoneOrder">
-                        <span class="glyphicon glyphicon-menu-hamburger"></span>
-                    </div>
-                    
-                    <nav class="header__nav">
-                        <ul class="header__navList">
-                            <li class="header__navItem">
-                                <a href="#" class="header__navLink" id="aboutMe">О себе</a>
-                            </li>
-                            <li class="header__navItem">
-                                <a href="#" class="header__navLink" id="myWorks">Портфолио</a>
-                            </li>
-                            <li class="header__navItem">
-                                <a href="#" class="header__navLink" id="myContacts">Контакты</a>
-                            </li>
-                        </ul>
-                    </nav>
-                </div>
-            </div>
+    <header class="header">
+        <div class="container header__inner">
+            <a href="#top" class="header__brand">Dmytro Koliasa <span>Senior Frontend Developer</span></a>
+            <button class="header__burger" type="button" aria-label="Menu" aria-expanded="false">&#9776;</button>
+            <nav class="header__nav">
+                <a href="#about" class="header__link">About</a>
+                <a href="#experience" class="header__link">Experience</a>
+                <a href="#recent" class="header__link">Projects</a>
+                <a href="#contacts" class="header__link">Contact</a>
+            </nav>
         </div>
     </header>
-    <!-- header End -->
-    
-    <div class="main">
-        <!-- profession -->
-        <div class="profession">
+
+    <main id="top">
+        <section class="hero">
             <div class="container">
-                <div class="row">
-                    <div class="col-xs-12">
-                        <h1 class="profession__mainTitle" id="profession__mainTitle">ВЕБ - вёрстка</h1>
-                    </div>
+                <span class="hero__tag">Open to opportunities</span>
+                <h1 class="hero__title">Senior <em>Frontend</em> Developer</h1>
+                <p class="hero__lead">React, Next.js and TypeScript. 10+ years of commercial web development, 7+ of them with React. I build maintainable, reliable and fast user interfaces.</p>
+                <div class="hero__actions">
+                    <a href="#recent" class="btn btn--primary">View work</a>
+                    <a href="#contacts" class="btn btn--ghost">Get in touch</a>
                 </div>
             </div>
-        </div>
-        <!-- profession End -->
+        </section>
 
-        <!-- aboutMe -->
-        <div class="aboutMe">
+        <section class="section" id="about">
             <div class="container">
-                <div class="row">
-                    <div class="col-xs-12">
-                        <h2 class="aboutMe__title">О себе</h2>
-                    </div>
+                <div class="section__head reveal">
+                    <div class="section__eyebrow">About</div>
+                    <h2 class="section__title">Professional summary</h2>
+                </div>
+                <p class="summary reveal">Frontend developer with 10+ years of commercial web development experience, including 7+ years with React. I specialize in React, Next.js and TypeScript, with a focus on maintainable architecture, reliable user interfaces and performance. I work with both established applications and new features, and use AI coding agents to speed up development while keeping engineering decisions and code quality under my control.</p>
+
+                <div class="section__head reveal" style="margin-top:72px">
+                    <div class="section__eyebrow">Skills</div>
+                    <h2 class="section__title">Technical skills</h2>
+                </div>
+                <div class="skillgroups">
+                    <div class="skillgroup reveal"><h3>Core</h3><ul class="chips"><li>React</li><li>Next.js</li><li>App Router</li><li>React Server Components</li><li>Server Actions</li><li>SSR</li><li>SSG</li><li>ISR</li><li>CSR</li><li>TypeScript</li><li>JavaScript (ES6+)</li><li>HTML5</li><li>CSS3</li></ul></div>
+                    <div class="skillgroup reveal"><h3>Architecture &amp; data</h3><ul class="chips"><li>Feature-Sliced Design</li><li>Reusable components &amp; hooks</li><li>Redux Toolkit</li><li>RTK Query</li><li>GraphQL</li><li>REST APIs</li></ul></div>
+                    <div class="skillgroup reveal"><h3>UI</h3><ul class="chips"><li>Tailwind CSS</li><li>shadcn/ui</li><li>Radix UI</li><li>SCSS</li><li>CSS Modules</li><li>Storybook</li><li>Responsive design</li></ul></div>
+                    <div class="skillgroup reveal"><h3>Quality &amp; performance</h3><ul class="chips"><li>Jest</li><li>Cypress</li><li>Playwright</li><li>Vitest</li><li>React Testing Library</li><li>Accessibility</li><li>Technical SEO</li><li>Rendering &amp; data-fetching optimization</li></ul></div>
+                    <div class="skillgroup reveal"><h3>Tooling</h3><ul class="chips"><li>Git</li><li>CI/CD</li><li>Docker</li><li>npm</li><li>Webpack</li><li>Vite</li><li>Turbopack</li><li>WordPress (headless CMS)</li></ul></div>
+                    <div class="skillgroup reveal"><h3>Web security</h3><ul class="chips"><li>Authentication</li><li>Authorization</li><li>XSS</li><li>CSRF</li><li>Content Security Policy</li></ul></div>
+                    <div class="skillgroup skillgroup--wide reveal"><h3>AI-assisted development</h3><p>Cursor and Claude Code in everyday development: planning tasks from specifications, implementing features, refactoring, debugging, reviewing code and writing tests. I configure agent skills, MCP integrations and project-specific context, then review generated changes, verify them against requirements and run automated checks before integration.</p></div>
                 </div>
             </div>
+        </section>
+
+        <section class="section" id="experience">
             <div class="container">
-                <div class="row">
-                    <div class="col-md-3 col-sm-4 col-xs-6 aboutMe__innerItem">
-                        <div class="aboutMe__item">
-                            <div class="aboutMe__itemHeader"><img src="img/html5.svg" alt="" class="aboutMe__img"></div>
-                            <div class="aboutMe__itemFooter">
-                                <div class="aboutMe__subject">HTML/HTML 5</div>
-                                <div class="aboutMe__skill">продвинутый уровень</div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-3 col-sm-4 col-xs-6 aboutMe__innerItem">
-                        <div class="aboutMe__item">
-                            <div class="aboutMe__itemHeader"><img src="img/css3.svg" alt="" class="aboutMe__img"></div>
-                            <div class="aboutMe__itemFooter">
-                                <div class="aboutMe__subject">CSS/CSS 3</div>
-                                <div class="aboutMe__skill">продвинутый уровень</div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-3 col-sm-4 col-xs-6 aboutMe__innerItem">
-                        <div class="aboutMe__item">
-                            <div class="aboutMe__itemHeader"><img src="img/javascript.svg" alt="" class="aboutMe__img"></div>
-                            <div class="aboutMe__itemFooter">
-                                <div class="aboutMe__subject">Javascript</div>
-                                <div class="aboutMe__skill">Базовые знания</div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-3 col-sm-4 col-xs-6 aboutMe__innerItem">
-                        <div class="aboutMe__item">
-                            <div class="aboutMe__itemHeader"><img src="img/jQuery.svg" alt="" class="aboutMe__img"></div>
-                            <div class="aboutMe__itemFooter">
-                                <div class="aboutMe__subject">jQuery</div>
-                                <div class="aboutMe__skill">Средний уровень</div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-3 col-sm-4 col-xs-6 aboutMe__innerItem">
-                        <div class="aboutMe__item">
-                            <div class="aboutMe__itemHeader"><img src="img/LESS.png" alt="" class="aboutMe__img"></div>
-                            <div class="aboutMe__itemFooter">
-                                <div class="aboutMe__subject">LESS</div>
-                                <div class="aboutMe__skill">Базовые знания</div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-3 col-sm-4 col-xs-6 aboutMe__innerItem">
-                        <div class="aboutMe__item">
-                            <div class="aboutMe__itemHeader"><img src="img/bootstrap.svg" alt="" class="aboutMe__img"></div>
-                            <div class="aboutMe__itemFooter">
-                                <div class="aboutMe__subject">Bootstrap</div>
-                                <div class="aboutMe__skill">Сетка</div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-3 col-sm-4 col-xs-6 aboutMe__innerItem">
-                        <div class="aboutMe__item">
-                            <div class="aboutMe__itemHeader"><img src="img/photoshop.svg" alt="" class="aboutMe__img"></div>
-                            <div class="aboutMe__itemFooter">
-                                <div class="aboutMe__subject">Photoshop</div>
-                                <div class="aboutMe__skill">Базовые знания</br>на уровне нарезки макетов</div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-3 col-sm-4 col-xs-6 aboutMe__innerItem">
-                        <div class="aboutMe__item">
-                            <div class="aboutMe__itemHeader"><img src="img/LCR_eng.png" alt="" class="aboutMe__img"></div>
-                            <div class="aboutMe__itemFooter">
-                                <div class="aboutMe__subject">English</div>
-                                <div class="aboutMe__skill">Базовые знания<br>на уровне чтения тех. документации</div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-3 col-sm-4 col-xs-6 aboutMe__innerItem">
-                        <div class="aboutMe__item">
-                            <div class="aboutMe__itemHeader"><img src="img/php.png" alt="" class="aboutMe__img"></div>
-                            <div class="aboutMe__itemFooter">
-                                <div class="aboutMe__subject">PHP</div>
-                                <div class="aboutMe__skill">Базовые знания</div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-3 col-sm-4 col-xs-6 aboutMe__innerItem">
-                        <div class="aboutMe__item">
-                            <div class="aboutMe__itemHeader"><img src="img/wordpress.png" alt="" class="aboutMe__img"></div>
-                            <div class="aboutMe__itemFooter">
-                                <div class="aboutMe__subject">Wordpress</div>
-                                <div class="aboutMe__skill">Посадка лендингов</div>
-                            </div>
-                        </div>
-                    </div>
+                <div class="section__head reveal">
+                    <div class="section__eyebrow">Experience</div>
+                    <h2 class="section__title">Where I've worked</h2>
+                </div>
+                <ol class="timeline">
+                    <li class="job reveal"><div class="job__date">Nov 2023 – Present</div><div><h3 class="job__title">onPoint Studio <span>Frontend Developer</span></h3><ul class="job__list"><li>Develop and maintain React and Next.js applications using TypeScript and GraphQL.</li><li>Build reusable UI components and hooks; implement rendering and routing strategies with SSR, SSG, ISR and CSR.</li><li>Integrate GraphQL APIs and WordPress as a headless CMS; build responsive interfaces with Tailwind CSS, shadcn/ui and SCSS.</li><li>Investigate and resolve frontend issues with a focus on maintainability and reliable application behavior.</li></ul></div></li>
+                    <li class="job reveal"><div class="job__date">Apr 2023 – Oct 2023</div><div><h3 class="job__title">ARMAR Solutions <span>Frontend Developer</span></h3><ul class="job__list"><li>Developed React and Next.js features with TypeScript, Redux Toolkit and RTK Query.</li><li>Applied Feature-Sliced Design; built reusable components and hooks with CSS Modules and Storybook.</li><li>Implemented SSR, SSG and routing, resolved defects and tested components with Cypress and Jest.</li></ul></div></li>
+                    <li class="job reveal"><div class="job__date">Dec 2021 – Feb 2023</div><div><h3 class="job__title">Astound Commerce <span>Frontend Developer</span></h3><ul class="job__list"><li>Developed e-commerce frontend features using React, Next.js, TypeScript and GraphQL in an SFCC environment.</li><li>Built reusable components and hooks, integrated GraphQL data and worked with Next.js rendering and routing.</li><li>Implemented responsive interfaces using Tailwind CSS and SCSS, and tested components with Cypress and Jest.</li></ul></div></li>
+                    <li class="job reveal"><div class="job__date">Feb 2019 – Dec 2021</div><div><h3 class="job__title">Puzzle Studio <span>Frontend / Backend Developer</span></h3><ul class="job__list"><li>Developed React and Redux applications using class and functional components, custom hooks and lifecycle methods.</li><li>Worked across frontend and backend features with JavaScript, Laravel, Bootstrap and SCSS.</li></ul></div></li>
+                    <li class="job reveal"><div class="job__date">May 2017 – Feb 2019</div><div><h3 class="job__title">SeoTM <span>Frontend Developer</span></h3><ul class="job__list"><li>Built responsive websites with HTML, CSS, JavaScript, jQuery and Bootstrap, and integrated layouts into WordPress.</li></ul></div></li>
+                    <li class="job reveal"><div class="job__date">May 2016 – May 2017</div><div><h3 class="job__title">Expensive.pro <span>Frontend Developer</span></h3><ul class="job__list"><li>Developed responsive web pages and integrated frontend layouts into WordPress.</li></ul></div></li>
+                </ol>
+                <p class="edu reveal"><strong>Education:</strong> Specialist degree — Zhytomyr Polytechnic State University, Ukraine<br><strong>Languages:</strong> English, Italian, Ukrainian, Russian</p>
+            </div>
+        </section>
+
+        <section class="section" id="recent">
+            <div class="container">
+                <div class="section__head reveal">
+                    <div class="section__eyebrow">Recent</div>
+                    <h2 class="section__title">Commercial work</h2>
+                </div>
+                <div class="works">
+                    <article class="work work--text reveal"><span class="work__badge">Frontend</span><p class="work__desc">Online ticket booking website (only Frontend)</p><a class="work__link" href="https://inbus.ua/" target="_blank" rel="nofollow noopener noreferrer">inbus.ua</a></article>
+                    <article class="work work--text reveal"><span class="work__badge">Frontend</span><p class="work__desc">Big online-store (only Frontend)</p><a class="work__link" href="https://estetic-shop.com.ua/" target="_blank" rel="nofollow noopener noreferrer">estetic-shop.com.ua</a></article>
+                    <article class="work work--text reveal"><span class="work__badge">Frontend</span><p class="work__desc">Big online-store (only Frontend)</p><a class="work__link" href="http://hoztovar.com.ua/" target="_blank" rel="nofollow noopener noreferrer">hoztovar.com.ua</a></article>
+                    <article class="work work--text reveal"><span class="work__badge">WordPress</span><p class="work__desc">Website with WordPress</p><a class="work__link" href="http://www.mt-alliance.com/" target="_blank" rel="nofollow noopener noreferrer">mt-alliance.com</a></article>
+                    <article class="work work--text reveal"><span class="work__badge">Frontend</span><p class="work__desc">Redesign of website for pharmacology company (only Frontend)</p><a class="work__link" href="https://collickid.ua/" target="_blank" rel="nofollow noopener noreferrer">collickid.ua</a></article>
+                    <article class="work work--text reveal"><span class="work__badge">Website</span><p class="work__desc">Paylite Merchant website</p><a class="work__link" href="https://paylitemerchant.com/" target="_blank" rel="nofollow noopener noreferrer">paylitemerchant.com</a></article>
+                    <article class="work work--text reveal"><span class="work__badge">Website</span><p class="work__desc">PVV website</p><a class="work__link" href="https://pvv.dk/" target="_blank" rel="nofollow noopener noreferrer">pvv.dk</a></article>
+                    <article class="work work--text reveal"><span class="work__badge">Website</span><p class="work__desc">Iguana Media Lab website</p><a class="work__link" href="https://www.iguanamedialab.dk/" target="_blank" rel="nofollow noopener noreferrer">iguanamedialab.dk</a></article>
+                    <article class="work work--text reveal"><span class="work__badge">Website</span><p class="work__desc">Haski website</p><a class="work__link" href="https://haski.ua/" target="_blank" rel="nofollow noopener noreferrer">haski.ua</a></article>
                 </div>
             </div>
-        </div>
-        <!-- aboutMe End -->
+        </section>
+    </main>
 
-        <!-- myWorks -->
-        <div class="myWorks">
-            <div class="container">
-                <div class="row">
-                    <div class="col-xs-12">
-                        <h2 class="myWorks__title">Мои работы</h2>
-                    </div>
-                </div>
-            </div>
-            <div class="container">
-                <div class="row">
-                    <div class="col-md-3 col-sm-4 col-xs-6 myWorks__innerItem">
-                        <div class="myWorks__item">
-                            <a href="http://www.performance-up.ru/" class="myWorks__headerLink"><img src="img/photos/performance_up.jpg" alt="" class="myWorks__img"></a>
-                            <div class="myWorks__footer">
-                                <a href="http://www.performance-up.ru/" class="myWorks__footerLink">Ссылка на сайт</a>
-                                <div class="myWorks__description">Внедрение системы для ведение базы клиентов</div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-3 col-sm-4 col-xs-6 myWorks__innerItem">
-                        <div class="myWorks__item">
-                            <a href="https://it-holder.ru/" class="myWorks__headerLink"><img src="img/photos/it_holder.jpg" alt="" class="myWorks__img"></a>
-                            <div class="myWorks__footer">
-                                <a href="https://it-holder.ru/" class="myWorks__footerLink">Ссылка на сайт</a>
-                                <div class="myWorks__description">Полный спектр услуг для бизнеса в сфере IT</div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-3 col-sm-4 col-xs-6 myWorks__innerItem">
-                        <div class="myWorks__item">
-                            <a href="http://discobanda.ru/" class="myWorks__headerLink"><img src="img/photos/discobanda.jpg" alt="" class="myWorks__img"></a>
-                            <div class="myWorks__footer">
-                                <a href="http://discobanda.ru/" class="myWorks__footerLink">Ссылка на сайт</a>
-                                <div class="myWorks__description">Самая зажигательная кавер-группа Москвы</div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-3 col-sm-4 col-xs-6 myWorks__innerItem">
-                        <div class="myWorks__item">
-                            <a href="http://zetmotors.ru/" class="myWorks__headerLink"><img src="img/photos/zetmotors.jpg" alt="" class="myWorks__img"></a>
-                            <div class="myWorks__footer">
-                                <a href="http://zetmotors.ru/" class="myWorks__footerLink">Ссылка на сайт</a>
-                                <div class="myWorks__description">Фаркопы и прицепы по ценам производителей</div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-3 col-sm-4 col-xs-6 myWorks__innerItem">
-                        <div class="myWorks__item">
-                            <a href="http://polzt.com.ua/" class="myWorks__headerLink"><img src="img/photos/polzt.jpg" alt="" class="myWorks__img"></a>
-                            <div class="myWorks__footer">
-                                <a href="http://polzt.com.ua/" class="myWorks__footerLink">Ссылка на сайт</a>
-                                <div class="myWorks__description">Ламинат из бельгии от производителя</div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-3 col-sm-4 col-xs-6 myWorks__innerItem">
-                        <div class="myWorks__item">
-                            <a href="http://mebel-expert.com.ua/" class="myWorks__headerLink"><img src="img/photos/mebel_expert.jpg" alt="" class="myWorks__img"></a>
-                            <div class="myWorks__footer">
-                                <a href="http://mebel-expert.com.ua/" class="myWorks__footerLink">Ссылка на сайт</a>
-                                <div class="myWorks__description">Изготовление мебели на заказ</div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-3 col-sm-4 col-xs-6 myWorks__innerItem">
-                        <div class="myWorks__item">
-                            <a href="https://kolyasademetrio.github.io/ceilings/" class="myWorks__headerLink"><img src="img/photos/ceilings.jpg" alt="" class="myWorks__img"></a>
-                            <div class="myWorks__footer">
-                                <a href="https://kolyasademetrio.github.io/ceilings/" class="myWorks__footerLink">ссылка на github</a>
-                                <div class="myWorks__description">Установка европейских натяжных потолков</div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-3 col-sm-4 col-xs-6 myWorks__innerItem">
-                        <div class="myWorks__item">
-                            <a href="https://kolyasademetrio.github.io/heavenOnEarth/" class="myWorks__headerLink"><img src="img/photos/heaven_on_earth.jpg" alt="" class="myWorks__img"></a>
-                            <div class="myWorks__footer">
-                                <a href="https://kolyasademetrio.github.io/heavenOnEarth/" class="myWorks__footerLink">ссылка на github</a>
-                                <div class="myWorks__description">Все операции с недвижимостью под ключ</div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-3 col-sm-4 col-xs-6 myWorks__innerItem">
-                        <div class="myWorks__item">
-                            <a href="https://kolyasademetrio.github.io/insuranceAgency/" class="myWorks__headerLink"><img src="img/photos/ensurance_agency.jpg" alt="" class="myWorks__img"></a>
-                            <div class="myWorks__footer">
-                                <a href="https://kolyasademetrio.github.io/insuranceAgency/" class="myWorks__footerLink">ссылка на github</a>
-                                <div class="myWorks__description">Страховое агенство</div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-3 col-sm-4 col-xs-6 myWorks__innerItem">
-                        <div class="myWorks__item">
-                            <a href="https://kolyasademetrio.github.io/dimbrowsky/" class="myWorks__headerLink"><img src="img/photos/dimbrowsky.jpg" alt="" class="myWorks__img"></a>
-                            <div class="myWorks__footer">
-                                <a href="https://kolyasademetrio.github.io/dimbrowsky/" class="myWorks__footerLink">ссылка на github</a>
-                                <div class="myWorks__description">SEO-Копирайтинг</div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-3 col-sm-4 col-xs-6 myWorks__innerItem">
-                        <div class="myWorks__item">
-                            <a href="https://kolyasademetrio.github.io/tents/" class="myWorks__headerLink"><img src="img/photos/tents.jpg" alt="" class="myWorks__img"></a>
-                            <div class="myWorks__footer">
-                                <a href="https://kolyasademetrio.github.io/tents/" class="myWorks__footerLink">ссылка на github</a>
-                                <div class="myWorks__description">Палатки всех видов и размеров</div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-3 col-sm-4 col-xs-6 myWorks__innerItem">
-                        <div class="myWorks__item">
-                            <a href="https://kolyasademetrio.github.io/internet/" class="myWorks__headerLink"><img src="img/photos/internet.jpg" alt="" class="myWorks__img"></a>
-                            <div class="myWorks__footer">
-                                <a href="https://kolyasademetrio.github.io/internet/" class="myWorks__footerLink">ссылка на github</a>
-                                <div class="myWorks__description">Безлимитный Интернет на основе Wi-Fi</div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-3 col-sm-4 col-xs-6 myWorks__innerItem">
-                        <div class="myWorks__item">
-                            <a href="https://kolyasademetrio.github.io/exchangers/" class="myWorks__headerLink"><img src="img/photos/exchangers.jpg" alt="" class="myWorks__img"></a>
-                            <div class="myWorks__footer">
-                                <a href="https://kolyasademetrio.github.io/exchangers/" class="myWorks__footerLink">ссылка на github</a>
-                                <div class="myWorks__description">Мониторинг обменников</div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-3 col-sm-4 col-xs-6 myWorks__innerItem">
-                        <div class="myWorks__item">
-                            <a href="https://kolyasademetrio.github.io/waypoints_lp/" class="myWorks__headerLink"><img src="img/photos/waypoints_lp.jpg" alt="" class="myWorks__img"></a>
-                            <div class="myWorks__footer">
-                                <a href="https://kolyasademetrio.github.io/waypoints_lp/" class="myWorks__footerLink">ссылка на github</a>
-                                <div class="myWorks__description">Waypoints landing page(test -> jQuery)</div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-3 col-sm-4 col-xs-6 myWorks__innerItem">
-                        <div class="myWorks__item">
-                            <a href="https://kolyasademetrio.github.io/apple_service/" class="myWorks__headerLink"><img src="img/photos/apple_service.jpg" alt="" class="myWorks__img"></a>
-                            <div class="myWorks__footer">
-                                <a href="https://kolyasademetrio.github.io/apple_service/" class="myWorks__footerLink">ссылка на github</a>
-                                <div class="myWorks__description">Сервис по ремонту телефонов Apple</div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <!-- myWorks End -->
-
-
-        <!-- myWorks -->
-        <div class="myWorks">
-            <div class="container">
-                <div class="row">
-                    <div class="col-xs-12">
-                        <h2 class="myWorks__title">Last projects</h2>
-                    </div>
-                </div>
-            </div>
-            <div class="container">
-                <div class="row">
-
-                    <div class="col-md-3 col-sm-4 col-xs-6 myWorks__innerItem">
-                        <div class="myWorks__item">
-                            <a href="https://algaph.com/" class="myWorks__headerLink"><img src="img/photos/performance_up.jpg" alt="" class="myWorks__img"></a>
-                            <div class="myWorks__footer">
-                                <a href="https://algaph.com/" class="myWorks__footerLink">Link to website</a>
-                                <div class="myWorks__description">Online-store with Wordpress</div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-md-3 col-sm-4 col-xs-6 myWorks__innerItem">
-                        <div class="myWorks__item">
-                            <a href="http://coffeepos.com.ua/" class="myWorks__headerLink"><img src="img/photos/performance_up.jpg" alt="" class="myWorks__img"></a>
-                            <div class="myWorks__footer">
-                                <a href="http://coffeepos.com.ua/" class="myWorks__footerLink">Link to website</a>
-                                <div class="myWorks__description">Landing page of mobile app with Wordpress</div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-md-3 col-sm-4 col-xs-6 myWorks__innerItem">
-                        <div class="myWorks__item">
-                            <a href="http://www.mt-alliance.com/" class="myWorks__headerLink"><img src="img/photos/performance_up.jpg" alt="" class="myWorks__img"></a>
-                            <div class="myWorks__footer">
-                                <a href="http://www.mt-alliance.com/" class="myWorks__footerLink">Link to website</a>
-                                <div class="myWorks__description">Website with Wordpress</div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-md-3 col-sm-4 col-xs-6 myWorks__innerItem">
-                        <div class="myWorks__item">
-                            <a href="https://collickid.ua/" class="myWorks__headerLink"><img src="img/photos/performance_up.jpg" alt="" class="myWorks__img"></a>
-                            <div class="myWorks__footer">
-                                <a href="https://collickid.ua/" class="myWorks__footerLink">Link to website</a>
-                                <div class="myWorks__description">Redesign of Website for pharmacology company (only Frontend)</div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-md-3 col-sm-4 col-xs-6 myWorks__innerItem">
-                        <div class="myWorks__item">
-                            <a href="http://dev.estetic-shop.com.ua" class="myWorks__headerLink"><img src="img/photos/performance_up.jpg" alt="" class="myWorks__img"></a>
-                            <div class="myWorks__footer">
-                                <a href="http://dev.estetic-shop.com.ua" class="myWorks__footerLink">Link to website</a>
-                                <div class="myWorks__description">Big online-store (only Frontend)</div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-md-3 col-sm-4 col-xs-6 myWorks__innerItem">
-                        <div class="myWorks__item">
-                            <a href="https://inbus.ua/" class="myWorks__headerLink"><img src="img/photos/performance_up.jpg" alt="" class="myWorks__img"></a>
-                            <div class="myWorks__footer">
-                                <a href="https://inbus.ua/" class="myWorks__footerLink">Link to website</a>
-                                <div class="myWorks__description">Online ticket booking website (only Frontend)</div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-md-3 col-sm-4 col-xs-6 myWorks__innerItem">
-                        <div class="myWorks__item">
-                            <a href="http://aurora.seocms.com.ua/" class="myWorks__headerLink"><img src="img/photos/performance_up.jpg" alt="" class="myWorks__img"></a>
-                            <div class="myWorks__footer">
-                                <a href="http://aurora.seocms.com.ua/" class="myWorks__footerLink">Link to website</a>
-                                <div class="myWorks__description">Landing page for a logistics company with Wordpress</div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-md-3 col-sm-4 col-xs-6 myWorks__innerItem">
-                        <div class="myWorks__item">
-                            <a href="http://hoztovar.com.ua/" class="myWorks__headerLink"><img src="img/photos/performance_up.jpg" alt="" class="myWorks__img"></a>
-                            <div class="myWorks__footer">
-                                <a href="http://hoztovar.com.ua/" class="myWorks__footerLink">Link to website</a>
-                                <div class="myWorks__description">Big online-store (only Frontend)</div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <!-- myWorks End -->
-    </div>
-
-    <!-- footer -->
-    <footer class="footer myContacts">
+    <footer class="footer" id="contacts">
         <div class="container">
-            <div class="row">
-                <div class="col-xs-12 footer__itemInner">
-                    <div class="footer__data">
-                        <div class="footer__myName">Коляса Дмитрий</div>
-                        <div class="footer__myProf">ВЕБ-верстка.</div>
-                    </div>
-
-                    <nav class="footer__nav">
-                        <ul class="footer__navList">
-                            <li class="footer__navItem">Skype: <a href="#" class="footer__navLink">kolyasademetrio</a>
-                            </li>
-                            <li class="footer__navItem">E-mail: <a href="#" class="footer__navLink"> kolyasademetrio@gmail.com</a>
-                            </li>
-                            <li class="footer__navItem">Тел.: <a href="tel:+38(068)957-18-24" class="footer__navLink">+38(068)957-18-24</a>
-                            </li>
-                        </ul>
-                    </nav>
+            <div class="footer__inner">
+                <div>
+                    <h2 class="footer__title">Let's work together</h2>
+                    <p class="footer__sub">Dmytro Koliasa · Senior Frontend Developer · Zhytomyr, Ukraine</p>
                 </div>
+                <ul class="contacts">
+                    <li class="contacts__item"><span class="contacts__label">E-mail</span><a class="contacts__value" href="mailto:kolyasademetrio@gmail.com">kolyasademetrio@gmail.com</a></li>
+                    <li class="contacts__item"><span class="contacts__label">Phone</span><a class="contacts__value" href="tel:+380689571824">+38 (068) 957-18-24</a></li>
+                    <li class="contacts__item"><span class="contacts__label">Telegram</span><a class="contacts__value" href="https://t.me/+380689571824" target="_blank" rel="noopener noreferrer">+38 (068) 957-18-24</a></li>
+                </ul>
             </div>
+            <p class="footer__copy">© Dmytro Koliasa</p>
         </div>
     </footer>
-    <!-- footer End -->
-    
 
-    <!-- jQuery (necessary for Bootstrap's JavaScript plugins) -->
-    <script src="js/jquery-1.12.3.min.js"></script>
-    <!-- custom js -->
-    <script type="text/javascript" src="js/script.js"></script>
+    <script src="js/script.js"></script>
 </body>
 </html>

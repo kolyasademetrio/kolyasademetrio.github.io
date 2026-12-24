@@ -1,92 +1,50 @@
-$(document).ready(function(){
+(function () {
+	var header = document.querySelector('.header');
+	var burger = document.querySelector('.header__burger');
+	var nav = document.querySelector('.header__nav');
+	var links = nav.querySelectorAll('.header__link');
 
-	/*--------------------------------- функция для адаптивного меню -----------------------------*/
-		function menuAdapt(menuBtn, menu, header) {
+	// header background after scroll
+	function onScroll() {
+		header.classList.toggle('is-scrolled', window.scrollY > 20);
+	}
+	window.addEventListener('scroll', onScroll, { passive: true });
+	onScroll();
 
-			var $menuBtn = menuBtn,
-				$menu = menu,
-				$header = header,
-				menuHeight;
+	// mobile menu
+	burger.addEventListener('click', function () {
+		var open = nav.classList.toggle('is-open');
+		burger.setAttribute('aria-expanded', open);
+	});
+	links.forEach(function (a) {
+		a.addEventListener('click', function () {
+			nav.classList.remove('is-open');
+			burger.setAttribute('aria-expanded', 'false');
+		});
+	});
 
-			$menuBtn.on('click', function(){
-				menuHeight = $header.height();
-				$menu.css('top', menuHeight);
-				$menu.slideToggle();
-			});
-
-			$(window).resize(function(){
-				if (window.matchMedia('(max-width: 768px)').matches && $($menu).is(':visible')) {
-					$($menu).hide();
-				} else if (window.matchMedia('(min-width: 768px)').matches) {
-					$($menu).show();
+	// reveal on scroll + active nav link
+	if ('IntersectionObserver' in window) {
+		var revealIO = new IntersectionObserver(function (entries) {
+			entries.forEach(function (e) {
+				if (e.isIntersecting) {
+					e.target.classList.add('is-visible');
+					revealIO.unobserve(e.target);
 				}
 			});
+		}, { threshold: 0.12 });
+		document.querySelectorAll('.reveal').forEach(function (el) { revealIO.observe(el); });
 
-		}
-
-		menuAdapt($('.header .glyphicon.glyphicon-menu-hamburger'), $('.header__navList'), $('.header'));
-	/*--------------------------------- функция для адаптивного меню End -------------------------*/
-
-
-
-	/*--------------------------------- функция для якоря -------------------------*/
-		function ancor (ancor, goal) {
-
-			$(ancor).on('click', function(e){
-			  $('html,body').stop().animate({ scrollTop: $(goal).offset().top - 80 }, 2000);
-			  e.preventDefault();
+		var sectionIO = new IntersectionObserver(function (entries) {
+			entries.forEach(function (e) {
+				if (!e.isIntersecting) return;
+				links.forEach(function (a) {
+					a.classList.toggle('is-active', a.getAttribute('href') === '#' + e.target.id);
+				});
 			});
-
-		}
-
-		ancor($('#aboutMe'), $('.aboutMe'));
-		ancor($('#myWorks'), $('.myWorks'));
-		ancor($('#myContacts'), $('.myContacts'));
-	/*--------------------------------- функция для якоря Конец -------------------------*/
-	
-	/*------------------- функция для добавления класса хеадеру -------------------------*/
-	function stickyElem($ancor, $stickyElem, classToAdd) {
-		var window_top = $(window).scrollTop(),
-			$ancor = $ancor,
-			$stickyElem = $stickyElem,
-			stickyElemHeight = $stickyElem.innerHeight(),
-			div_top = $ancor.offset().top - stickyElemHeight;
-
-		if (window_top > div_top) {
-			$stickyElem.addClass(classToAdd);
-		} else {
-			$stickyElem.removeClass(classToAdd);
-		}
-
+		}, { rootMargin: '-45% 0px -50% 0px' });
+		document.querySelectorAll('main section[id], footer[id]').forEach(function (s) { sectionIO.observe(s); });
+	} else {
+		document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('is-visible'); });
 	}
-
-	$(window).scroll(function(){
-		stickyElem($('.profession__mainTitle'), $('.header'), 'headerColorBrown');
-	});
-
-	stickyElem($('.profession__mainTitle'), $('.header'), 'headerColorBrown');
-	/*------------------------- функция для добавления класса хеадеру Конец -------------------------*/
-
-
-	/*----------------------------- функция для добавления класса хеадеру 2 -------------------------*/
-	function visibleElem ($ancor, $elemToAddClass, classToAdd) {
-		var docViewTop = $(window).scrollTop(),
-		    docViewBottom = docViewTop + $(window).height(),
-		    $ancor = $ancor,
-		    ancorTop = $ancor.offset().top,
-		    ancorBottom = ancorTop + $ancor.innerHeight();
-
-	    if (docViewBottom >= ancorTop) {
-	    	$elemToAddClass.addClass(classToAdd);
-	    } else {
-	    	$elemToAddClass.removeClass(classToAdd);
-	    }
-	}
-
-	$(window).scroll(function(){
-		visibleElem ($('.myWorks'), $('.header'), 'headerColorBlue');
-	});
-
-	visibleElem ($('.myWorks'), $('.header'), 'headerColorBlue');
-	/*---------------------------- функция для добавления класса хеадеру 2 Конец --------------------*/
-});
+})();
